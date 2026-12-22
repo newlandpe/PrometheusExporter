@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace ChernegaSergiy\PrometheusExporter;
+namespace Newlandpe\PrometheusExporter;
 
 use pocketmine\event\Listener;
 use pocketmine\event\player\PlayerJoinEvent;

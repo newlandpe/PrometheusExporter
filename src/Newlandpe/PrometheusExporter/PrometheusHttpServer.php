@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace ChernegaSergiy\PrometheusExporter;
+namespace Newlandpe\PrometheusExporter;
 
 final class PrometheusHttpServer{
     /** @var resource|null */
