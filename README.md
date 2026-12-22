@@ -26,7 +26,7 @@ Follow these quick steps to get the exporter running on your server:
        +-- plugin.yml
        +-- resources/
        |   \-- config.yml
-       \-- src/ChernegaSergiy/PrometheusExporter/
+       \-- src/Newlandpe/PrometheusExporter/
            +-- Main.php
            +-- MetricsStore.php
            \-- PrometheusHttpServer.php
