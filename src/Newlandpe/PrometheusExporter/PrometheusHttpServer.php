@@ -73,7 +73,7 @@ final class PrometheusHttpServer{
 
             $firstLine = strtok($request, "\r\n") ?: "";
             $parts = explode(" ", $firstLine, 3);
-            $method = $parts[0] ?? "";
+            $method = $parts[0];
             $uri = $parts[1] ?? "/";
 
             if($method !== "GET" && $method !== "HEAD"){
