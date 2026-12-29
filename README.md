@@ -4,11 +4,11 @@ PrometheusExporter exposes basic PocketMine-MP metrics over an HTTP endpoint tha
 
 ## Features
 
-- Lightweight HTTP server serving `/metrics` in Prometheus text format
-- Gauges for online players, TPS (current & average), tick usage, and PHP memory stats
-- Counters for player joins/quits with last join ping (persisted across restarts)
-- Configurable bind address, port, tick interval, and memory metrics toggle
-- No external extensions required; uses PHP stream sockets and PocketMine scheduler
+- **Metrics Endpoint:** Serves `/metrics` in Prometheus text format through a lightweight built-in HTTP server.
+- **Live Server Gauges:** Reports online players, current and average TPS and tick usage, and PHP memory statistics.
+- **Player Counters:** Counts joins and quits, keeps the totals across restarts, and records the ping of the last join.
+- **Configuration:** Set the bind address, port and refresh interval, and turn memory metrics on or off.
+- **No Extra Extensions:** Uses only PHP stream sockets and the PocketMine-MP scheduler.
 
 ## Installation
 
