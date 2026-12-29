@@ -1,4 +1,4 @@
-# <img src=".github/logo.png" align="right" width="128" alt="PrometheusExporter logo">Prometheus Metrics Exporter for PocketMine-MP [![Poggit CI](https://poggit.pmmp.io/ci.shield/newlandpe/PrometheusExporter/PrometheusExporter)](https://poggit.pmmp.io/ci/newlandpe/PrometheusExporter/PrometheusExporter)
+# <img src=".github/logo.png" align="right" width="128" alt="PrometheusExporter logo">Prometheus Metrics Exporter for PocketMine-MP [![Build](https://github.com/newlandpe/PrometheusExporter/actions/workflows/build.yml/badge.svg)](https://github.com/newlandpe/PrometheusExporter/actions/workflows/build.yml)
 
 PrometheusExporter exposes basic PocketMine-MP metrics over an HTTP endpoint that Prometheus can scrape. It provides live telemetry for players, TPS, tick usage, and PHP memory, and keeps cumulative counters in `plugin_data` so joins/quits survive restarts.
 
