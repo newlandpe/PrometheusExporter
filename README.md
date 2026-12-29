@@ -1,6 +1,4 @@
-<img src=".github/logo.png" align="right" width="128" alt="PrometheusExporter logo">
-
-# Prometheus Metrics Exporter for PocketMine-MP
+# <img src=".github/logo.png" align="right" width="128" alt="PrometheusExporter logo">Prometheus Metrics Exporter for PocketMine-MP
 
 [![Poggit CI](https://poggit.pmmp.io/ci.shield/newlandpe/PrometheusExporter/PrometheusExporter)](https://poggit.pmmp.io/ci/newlandpe/PrometheusExporter/PrometheusExporter)
 
